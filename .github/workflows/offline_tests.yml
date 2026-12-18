@@ -1,0 +1,16 @@
+name: Offline core
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  standard-library:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run isolated tests without installed packages
+        run: python3 -I -S -B tests/test_core.py
+      - name: Check the entry point
+        run: python3 -I -S -B main.py demo --svg "$RUNNER_TEMP/route.svg" --xml "$RUNNER_TEMP/task.xml"

@@ -1,0 +1,6 @@
+include main.py requirements.txt
+recursive-include configs *.json
+recursive-include tests *.py
+recursive-include scripts *.py
+recursive-include docs *.md *.svg
+recursive-include models/pretrained manifest.json encoder.pt decoder.pt planner.pt

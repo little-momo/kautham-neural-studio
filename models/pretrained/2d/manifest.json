@@ -1,0 +1,9 @@
+{
+  "dimension": 2,
+  "source": "Legacy MPNet",
+  "sha256": {
+    "decoder.pt": "123140c47e3f19cb3f4ee66f938496c59276124a59a32f0b51bdb584725e2102",
+    "encoder.pt": "0c1bcc564f476ce03d1cf17d15e4364f66ae3dbb9193c1493cdd8fd8da0ba95f",
+    "planner.pt": "05aec74d4bdf356f7190f2b41bce99db1093625f1e96c0baeb35c0bf10f47b04"
+  }
+}

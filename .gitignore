@@ -1,0 +1,46 @@
+# Local archive, generated datasets and training runs
+/.legacy/
+/outputs/
+/runs/
+/datasets/
+/checkpoints/
+*.zip
+*.log
+
+# Only ship the two reviewed MPNet bundles
+/models/*
+!/models/pretrained/
+/models/pretrained/*
+!/models/pretrained/2d/
+!/models/pretrained/3d/
+*.pkl
+*.pt
+*.pth
+*.ckpt
+/models/pretrained/*/*
+!/models/pretrained/*/manifest.json
+!/models/pretrained/*/encoder.pt
+!/models/pretrained/*/decoder.pt
+!/models/pretrained/*/planner.pt
+
+# Python environments, packaging and test output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage*
+htmlcov/
+
+# Local configuration and editors
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,19 @@
+{
+  "dimension": 2,
+  "boxes": 7,
+  "size": 0.06,
+  "seed": 42,
+  "environments": 4,
+  "paths": 8,
+  "attempts": 10,
+  "expansions": 1500,
+  "epochs": 20,
+  "batch": 32,
+  "learning_rate": 0.001,
+  "device": "auto",
+  "output": "outputs",
+  "models": "models/pretrained",
+  "problem": "",
+  "model_dir": "",
+  "ros_timeout": 60
+}

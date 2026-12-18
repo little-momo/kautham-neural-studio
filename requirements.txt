@@ -1,0 +1,4 @@
+# Install from the repository root with python -m pip install -r requirements.txt
+# The desktop extra includes PySide6. The ml extra includes PyTorch and NumPy.
+# Version constraints are maintained in pyproject.toml. ROS is installed separately.
+-e .[desktop,ml]

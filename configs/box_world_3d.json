@@ -1,0 +1,8 @@
+{
+  "dimension": 3,
+  "boxes": 10,
+  "size": 0.1,
+  "environments": 4,
+  "paths": 8,
+  "seed": 42
+}
